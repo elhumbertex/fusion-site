@@ -78,11 +78,20 @@ L = {
         "analogy": "Analogía",
         "about_analogy": "Si la conversación sobre la fusión fuera una gran conferencia, hoy casi la mitad de las charlas serían en inglés y solo 6 de cada 100 en español. Fusión en 5 minutos quiere ser el intérprete en la cabina para más de 640 millones de personas.",
         "about_h_author": "El autor",
-        "about_author": [
-            "Tuve la suerte de ser el último estudiante de doctorado de <strong>Francis F. Chen</strong>, autor de <em>Introduction to Plasma Physics and Controlled Fusion</em>, el libro con el que generaciones de físicos aprendieron sobre plasmas.",
-            "Después de obtener mi doctorado en la <strong>Universidad de California, Los Ángeles (UCLA)</strong>, trabajé en <strong>Intel Corporation</strong>, donde estuve a cargo de equipos de grabado por plasma (<em>plasma etchers</em>) y desarrollé procesos para la fabricación de microprocesadores. Luego di el salto a la fusión nuclear en la <strong>DIII-D National Fusion Facility</strong>, primero en el grupo de operaciones y después en el sistema de calentamiento por resonancia ciclotrónica de electrones (ECH). Más tarde pasé a la <strong>EPFL</strong>, en Suiza, donde trabajé en la instalación FALCON con los girotrones para ITER. En <strong>Type One Energy</strong> fui ingeniero computacional y después estuve a cargo del diseño e implementación del sistema ECH. Hoy trabajo en <strong>Helion Energy</strong>, donde hago simulaciones multifísicas.",
-            "Desde 2005 participo activamente en actividades de divulgación científica en Estados Unidos y Perú. También he dado charlas sobre fusión y sobre estudios de posgrado en diversas universidades del Perú.",
-        ],
+        "about_author": {
+            "intro": "Humberto es doctor por la Universidad de California, Los Ángeles (UCLA), donde fue el último estudiante de doctorado de <strong>Francis F. Chen</strong>, autor de <em>Introduction to Plasma Physics and Controlled Fusion</em>. Desde entonces ha dedicado más de 15 años al plasma, en la industria de semiconductores, en startups, en laboratorios nacionales y en universidades.",
+            "h_career": "Del chip a la fusión",
+            "career": "Pocas carreras recorren tantas caras del plasma. Humberto empezó usándolo para fabricar microprocesadores en <strong>Intel Corporation</strong> y después se sumó a la fusión, donde ha trabajado con casi todos sus enfoques: tokamaks en la <strong>DIII-D National Fusion Facility</strong>, en Estados Unidos, y en el <strong>Swiss Plasma Center de la EPFL</strong>, en Suiza, con contribuciones para ITER; stellarators en <strong>Type One Energy</strong>; y hoy una configuración de fusión lineal en <strong>Helion</strong>. En cada etapa ha unido laboratorios públicos, empresas privadas y equipos internacionales, y esa mirada amplia es la que lleva a cada artículo.",
+            "h_edu": "Un compromiso constante con la educación",
+            "edu_intro": "A la par de su carrera técnica, Humberto ha dedicado buena parte de su tiempo a acercar la ciencia a las personas:",
+            "edu": [
+                ("Divulgación en los laboratorios", "Durante seis años lideró las actividades de divulgación de DIII-D. Dio recorridos y demostraciones para todo tipo de público, creó una experiencia interactiva con pantalla táctil para las visitas y participó en ferias de ciencia en barrios de bajos recursos. En Suiza impulsó recorridos virtuales por los laboratorios del Swiss Plasma Center y aplicaciones de simulación para enseñar física e ingeniería."),
+                ("Oportunidades para estudiantes peruanos", "En 2017 impulsó la primera pasantía de estudiantes peruanos en DIII-D. Fue mentor y presidente del comité de admisión de Física del programa REPU, que lleva a universitarios peruanos a investigar en instituciones de primer nivel, y coordinador de Clubes de Ciencia Perú."),
+                ("Mentoría", "Ha asesorado a estudiantes de pregrado y posgrado sobre cómo postular a programas de doctorado y planear su carrera. Para ayudarlos creó <em>The GradSchool App</em> y la agenda <em>Exploratoria Journal</em>, pensada para inspirar a los adolescentes a descubrir la ciencia y la ingeniería."),
+                ("Charlas y eventos", "Da charlas sobre fusión y estudios de posgrado en universidades del Perú, llevó a Lima el documental sobre fusión <em>Let There Be Light</em> y ha sido orador principal en eventos internacionales de simulación aplicada a la fusión."),
+            ],
+            "close": "<strong>Fusión en 5 minutos</strong> une esos dos caminos: la experiencia de quien ha trabajado dentro de los reactores y la vocación de quien quiere que más personas, en su propio idioma, entiendan la energía de las estrellas.",
+        },
         "about_notice": "<strong>Aviso:</strong> El propósito de este contenido es educativo y de divulgación, por lo que busca ofrecer información objetiva. Cualquier opinión personal es mía y no representa la posición de la empresa en la que trabajo ni de ninguna otra organización. En la investigación, el desarrollo y el diseño de esta página web se utilizaron herramientas de inteligencia artificial.",
     },
     "en": {
@@ -136,11 +145,20 @@ L = {
         "analogy": "Analogy",
         "about_analogy": "If the conversation about fusion were a big conference, today almost half the talks would be in English and only 6 in 100 in Spanish. Fusión en 5 minutos wants to be the interpreter in the booth for more than 640 million people.",
         "about_h_author": "The author",
-        "about_author": [
-            "I was lucky to be the last PhD student of <strong>Francis F. Chen</strong>, author of <em>Introduction to Plasma Physics and Controlled Fusion</em>, the book from which generations of physicists learned about plasmas.",
-            "After earning my PhD at the <strong>University of California, Los Angeles (UCLA)</strong>, I worked at <strong>Intel Corporation</strong>, where I was responsible for plasma etchers and developed processes for manufacturing microprocessors. I then made the jump to nuclear fusion at the <strong>DIII-D National Fusion Facility</strong>, first in the operations group and then on the electron cyclotron heating (ECH) system. Later I moved to <strong>EPFL</strong> in Switzerland, where I worked at the FALCON facility with the gyrotrons for ITER. At <strong>Type One Energy</strong> I was a computational engineer and later led the design and implementation of the ECH system. Today I work at <strong>Helion Energy</strong>, where I run multiphysics simulations.",
-            "Since 2005 I have been actively involved in science outreach in the United States and Peru. I have also given talks about fusion and about graduate studies at several universities in Peru.",
-        ],
+        "about_author": {
+            "intro": "Humberto holds a PhD from the University of California, Los Angeles (UCLA), where he was the last doctoral student of <strong>Francis F. Chen</strong>, author of <em>Introduction to Plasma Physics and Controlled Fusion</em>. Since then he has devoted more than 15 years to plasma, in the semiconductor industry, startups, national laboratories and universities.",
+            "h_career": "From the chip to fusion",
+            "career": "Few careers cover so many sides of plasma. Humberto started out using it to manufacture microprocessors at <strong>Intel Corporation</strong> and then moved into fusion, where he has worked with almost all of its approaches: tokamaks at the <strong>DIII-D National Fusion Facility</strong> in the United States and at the <strong>Swiss Plasma Center at EPFL</strong> in Switzerland, with contributions to ITER; stellarators at <strong>Type One Energy</strong>; and today a linear fusion configuration at <strong>Helion</strong>. At every stage he has brought together public laboratories, private companies and international teams, and he brings that broad view to every article.",
+            "h_edu": "A lasting commitment to education",
+            "edu_intro": "Alongside his technical career, Humberto has devoted much of his time to bringing science closer to people:",
+            "edu": [
+                ("Outreach in the laboratories", "For six years he led outreach at DIII-D. He gave tours and demonstrations for all kinds of audiences, created an interactive touch-screen experience for visitors and took part in science fairs in underserved neighborhoods. In Switzerland he drove virtual tours of the Swiss Plasma Center laboratories and simulation apps for teaching physics and engineering."),
+                ("Opportunities for Peruvian students", "In 2017 he championed the first internship for Peruvian students at DIII-D. He was a mentor and head of the Physics admissions committee of the REPU program, which places Peruvian undergraduates in research internships at leading institutions, and a coordinator of Clubes de Ciencia Perú."),
+                ("Mentoring", "He has advised undergraduate and graduate students on how to apply to doctoral programs and plan their careers. To help them, he created <em>The GradSchool App</em> and <em>Exploratoria Journal</em>, a planner designed to inspire teenagers to discover science and engineering."),
+                ("Talks and events", "He gives talks on fusion and graduate studies at universities in Peru, brought the fusion documentary <em>Let There Be Light</em> to Lima and has been a keynote speaker at international events on simulation for fusion."),
+            ],
+            "close": "<strong>Fusión en 5 minutos</strong> brings these two paths together: the experience of someone who has worked inside the reactors and the drive to help more people understand the energy of the stars in their own language.",
+        },
         "about_notice": "<strong>Disclaimer:</strong> This content is intended for educational and outreach purposes, so it aims to provide objective information. Any personal opinions are my own and do not represent the position of my employer or any other organization. Artificial intelligence tools were used in the research, development and design of this website.",
     },
 }
@@ -295,6 +313,11 @@ def build_about(lang):
     out = head(lang, t["about_title"], t["about_desc"], root, "home", alt)
     out += nav(lang, root, "about", alt)
     p = lambda items: "\n".join(f"      <p>{x}</p>" for x in items)
+    A = t["about_author"]
+    author = (f"      <p>{A['intro']}</p>\n      <h3 class=\"sub-h\">{A['h_career']}</h3>\n      <p>{A['career']}</p>\n"
+              f"      <h3 class=\"sub-h\">{A['h_edu']}</h3>\n      <p>{A['edu_intro']}</p>\n      <ul class=\"lista\">\n"
+              + "\n".join(f"        <li><strong>{h}.</strong> {x}</li>" for h, x in A["edu"])
+              + f"\n      </ul>\n      <p>{A['close']}</p>")
     cards = "\n".join(
         f'      <div class="aud" style="--c:var(--{c})"><h3>{h}</h3><p>{x}</p></div>'
         for (h, x), c in zip(t["why_cards"], ["violet", "magenta", "orange", "violet"]))
@@ -317,7 +340,7 @@ def build_about(lang):
 
     <div class="sec-h" style="margin-top:48px"><span class="num" style="--c:var(--orange);color:#1C1917">3</span><h2>{t['about_h_author']}</h2></div>
     <div class="autor" style="border-left-color:var(--magenta);margin:0 0 16px"><b>Humberto Torreblanca, PhD</b><span>{t['role']}</span></div>
-{p(t['about_author'])}
+{author}
 
     <div style="margin-top:56px"><p class="aviso">{t['about_notice']}</p></div>
   </section>
