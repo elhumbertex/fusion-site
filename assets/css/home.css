@@ -75,7 +75,8 @@ h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.08;margin:0;text-wrap:
 .analogia p{margin:0}
 
 /* About */
-.about p{color:var(--ink2);margin:0 0 16px;max-width:760px}
+.about p{color:var(--ink2);margin:0 0 16px}
+.about .analogia p{color:#1C1917;margin:0}
 .aviso{background:var(--card);border-radius:12px;padding:16px 18px;font-size:13px;color:var(--ink2);line-height:1.55}
 
 footer{background:var(--dark);border-top:1px solid var(--line);padding:28px 0;font-size:14px;color:var(--ink2)}
