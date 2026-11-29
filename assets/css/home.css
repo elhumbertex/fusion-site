@@ -81,4 +81,8 @@ h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.08;margin:0;text-wrap:
 footer{background:var(--dark);border-top:1px solid var(--line);padding:28px 0;font-size:14px;color:var(--ink2)}
 footer .inner{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 .hash{color:var(--gold);font-weight:700}
+.about-hero{padding:clamp(36px,5vw,56px) 0}
+.about-hero .inner{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
+.hero-img{width:100%;height:auto;display:block;border-radius:16px;box-shadow:0 12px 32px rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.35)}
+@media(max-width:760px){.about-hero .inner{grid-template-columns:minmax(0,1fr)}}
 [hidden]{display:none!important}

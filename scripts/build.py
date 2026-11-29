@@ -61,6 +61,7 @@ L = {
         "about_pill": "Sobre mí",
         "about_h1": "Sobre la serie y su autor",
         "about_lead": "Por qué existe “Fusión en 5 minutos” y quién la escribe.",
+        "about_img_alt": "Ilustración: un balancín inclinado hacia el inglés, que tiene el 49.5% del contenido web, mientras una persona empuja una esfera con el conocimiento sobre fusión hacia el español, que tiene el 6% del contenido web y más de 640 millones de hablantes.",
         "about_h_init": "La iniciativa",
         "about_init": [
             "Llevo años trabajando en fusión, y hay algo que me preocupa: casi toda la información sobre ella está en inglés, desde los artículos científicos y los reportes de la industria hasta las noticias de cada nuevo récord. La fusión vive su momento más emocionante, con récords de laboratorio, miles de millones de dólares de inversión privada y una carrera entre países por construir la primera central. Mientras tanto, más de 640 millones de hispanohablantes miran desde afuera.",
@@ -111,6 +112,7 @@ L = {
         "about_pill": "About",
         "about_h1": "About the series and its author",
         "about_lead": "Why “Fusión en 5 minutos” exists and who writes it.",
+        "about_img_alt": "Illustration: a seesaw tilted toward English, which has 49.5% of web content, while a person pushes a sphere of fusion knowledge toward Spanish, which has 6% of web content and more than 640 million speakers.",
         "about_h_init": "The initiative",
         "about_init": [
             "I have worked in fusion for years, and one thing worries me: almost all the information about it is in English, from scientific papers and industry reports to the news of every new record. Fusion is living its most exciting moment, with laboratory records, billions of dollars of private investment and a race among countries to build the first power plant. Meanwhile, more than 640 million Spanish speakers are watching from the outside.",
@@ -280,13 +282,14 @@ def build_about(lang):
     out += nav(lang, root, "about", alt)
     p = lambda items: "\n".join(f"      <p>{x}</p>" for x in items)
     out += f"""
-<header class="hero" style="padding-bottom:clamp(48px,6vw,72px)">
+<header class="hero about-hero">
   <div class="inner">
     <div>
       <span class="pill">{t['about_pill']}</span>
       <h1>{t['about_h1']}</h1>
       <p>{t['about_lead']}</p>
     </div>
+    <img class="hero-img" src="{root}assets/img/iniciativa-balancin-{lang}.webp" width="1800" height="1012" alt="{t['about_img_alt']}">
   </div>
 </header>
 
