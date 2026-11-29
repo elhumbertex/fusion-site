@@ -282,15 +282,9 @@ def build_about(lang):
     out += nav(lang, root, "about", alt)
     p = lambda items: "\n".join(f"      <p>{x}</p>" for x in items)
     out += f"""
-<header class="hero about-hero">
-  <div class="inner">
-    <div>
-      <span class="pill">{t['about_pill']}</span>
-      <h1>{t['about_h1']}</h1>
-      <p>{t['about_lead']}</p>
-    </div>
-    <img class="hero-img" src="{root}assets/img/iniciativa-balancin-{lang}.webp" width="1800" height="1012" alt="{t['about_img_alt']}">
-  </div>
+<header class="about-hero">
+  <h1 class="sr-only">{t['about_h1']}</h1>
+  <img src="{root}assets/img/iniciativa-balancin-{lang}.webp" width="1800" height="1012" alt="{t['about_img_alt']}">
 </header>
 
 <main class="inner">
