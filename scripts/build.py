@@ -64,12 +64,19 @@ L = {
         "about_img_alt": "Ilustración: un balancín inclinado hacia el inglés, que tiene el 49.5% del contenido web, mientras una persona empuja una esfera con el conocimiento sobre fusión hacia el español, que tiene el 6% del contenido web y más de 640 millones de hablantes.",
         "about_h_init": "La iniciativa",
         "about_init": [
-            "Llevo años trabajando en fusión, y hay algo que me preocupa: casi toda la información sobre ella está en inglés, desde los artículos científicos y los reportes de la industria hasta las noticias de cada nuevo récord. La fusión vive su momento más emocionante, con récords de laboratorio, miles de millones de dólares de inversión privada y una carrera entre países por construir la primera central. Mientras tanto, más de 640 millones de hispanohablantes miran desde afuera.",
-            "Pienso en los estudiantes de Perú y en los hispanohablantes que podrían ser los científicos e ingenieros de esta industria, pero que no encuentran por dónde empezar en su idioma. Pienso también en los periodistas, los empresarios y los responsables de políticas públicas que tendrán que tomar decisiones sobre esta tecnología sin información clara a la mano.",
-            "Por eso creé <strong>Fusión en 5 minutos</strong>. Cada semana escribo un artículo en español que explica un tema de fusión con un lenguaje claro, cifras verificadas, analogías de la vida diaria y esquemas que ayudan a visualizar los conceptos. Mi objetivo es simple: que el conocimiento sobre la energía de las estrellas no tenga barreras de idioma. También publico cada artículo en inglés, para que la conversación vaya en ambas direcciones.",
+            "Casi todo lo que se publica sobre energía de fusión está en inglés: los artículos científicos, los reportes de la industria y las noticias de cada nuevo récord. Y todo esto ocurre en el momento más emocionante de la fusión, con récords de laboratorio, miles de millones de dólares de inversión privada y una carrera entre países por construir la primera central. Mientras tanto, más de 640 millones de hispanohablantes siguen esta historia desde afuera.",
+            "Cada semana, <strong>Fusión en 5 minutos</strong> publica un artículo en español que explica un tema de fusión con lenguaje claro, cifras verificadas, analogías de la vida diaria y esquemas que ayudan a visualizar los conceptos. Cada artículo también se publica en inglés, para que la conversación fluya en ambas direcciones.",
+            "El objetivo es simple: que el conocimiento sobre la energía de las estrellas no tenga barreras de idioma.",
+        ],
+        "why_h": "¿Por qué importa?",
+        "why_cards": [
+            ("Para periodistas", "La misión del periodismo es informar a todos los estratos de la sociedad. La fusión llega a los titulares con cada récord, pero rara vez con el contexto para entenderlo. Cada artículo explica qué significa realmente una cifra, qué falta por resolver y qué es todavía una promesa, con fuentes verificadas y gráficos listos para citar. Así es más fácil llevar esta historia a cualquier audiencia con precisión, sin exagerar ni minimizar."),
+            ("Para empresarios", "La fusión ya es una industria, con inversión privada, cadenas de suministro y contratos de compra de energía. Detrás vienen oportunidades en manufactura avanzada, materiales, imanes superconductores, software y servicios de ingeniería. Entender la tecnología y sus plazos reales ayuda a detectar a tiempo dónde puede participar su empresa o su país."),
+            ("Para responsables de políticas públicas", "Los países que hoy definen sus marcos regulatorios, sus programas de formación y su participación en proyectos internacionales serán los que aprovechen la fusión cuando llegue a la red. Estos artículos ofrecen una base clara sobre historia, geopolítica, economía y seguridad para tomar decisiones informadas sobre una tecnología que podría transformar la soberanía energética."),
+            ("Para estudiantes", "La industria de la fusión ya emplea a más de 16,000 personas y necesitará muchas más: físicos, ingenieros, programadores, técnicos y especialistas en materiales. Muchos estudiantes de Perú y del resto del mundo hispanohablante podrían ser parte de ella, pero no saben por dónde empezar en su idioma. Cada artículo es una puerta de entrada para descubrir el campo y para imaginar una carrera en él."),
         ],
         "analogy": "Analogía",
-        "about_analogy": "Si la conversación sobre la fusión fuera una gran conferencia, hoy casi la mitad de las charlas serían en inglés y solo 6 de cada 100 en español. Quiero ser el intérprete en la cabina para más de 640 millones de personas.",
+        "about_analogy": "Si la conversación sobre la fusión fuera una gran conferencia, hoy casi la mitad de las charlas serían en inglés y solo 6 de cada 100 en español. Fusión en 5 minutos quiere ser el intérprete en la cabina para más de 640 millones de personas.",
         "about_h_author": "El autor",
         "about_author": [
             "Tuve la suerte de ser el último estudiante de doctorado de <strong>Francis F. Chen</strong>, autor de <em>Introduction to Plasma Physics and Controlled Fusion</em>, el libro con el que generaciones de físicos aprendieron sobre plasmas.",
@@ -115,12 +122,19 @@ L = {
         "about_img_alt": "Illustration: a seesaw tilted toward English, which has 49.5% of web content, while a person pushes a sphere of fusion knowledge toward Spanish, which has 6% of web content and more than 640 million speakers.",
         "about_h_init": "The initiative",
         "about_init": [
-            "I have worked in fusion for years, and one thing worries me: almost all the information about it is in English, from scientific papers and industry reports to the news of every new record. Fusion is living its most exciting moment, with laboratory records, billions of dollars of private investment and a race among countries to build the first power plant. Meanwhile, more than 640 million Spanish speakers are watching from the outside.",
-            "I think of students in Peru and of Spanish speakers who could become the scientists and engineers of this industry but can't find where to start in their own language. I also think of the journalists, business leaders and policymakers who will have to make decisions about this technology without clear information at hand.",
-            "That's why I created <strong>Fusión en 5 minutos</strong> (“Fusion in 5 Minutes”). Every week I write an article in Spanish that explains a fusion topic with clear language, verified figures, everyday analogies and diagrams that help visualize the concepts. I also publish each article in English, so the conversation flows both ways. My goal is simple: knowledge about the energy of the stars should have no language barriers.",
+            "Almost everything published about fusion energy is in English: scientific papers, industry reports and the news of every new record. And all this is happening at fusion's most exciting moment, with laboratory records, billions of dollars of private investment and a race among countries to build the first power plant. Meanwhile, more than 640 million Spanish speakers are following this story from the outside.",
+            "Every week, <strong>Fusión en 5 minutos</strong> (“Fusion in 5 Minutes”) publishes an article in Spanish that explains a fusion topic with clear language, verified figures, everyday analogies and diagrams that help visualize the concepts. Each article is also published in English, so the conversation flows both ways.",
+            "The goal is simple: knowledge about the energy of the stars should have no language barriers.",
+        ],
+        "why_h": "Why it matters",
+        "why_cards": [
+            ("For journalists", "The mission of journalism is to inform every layer of society. Fusion makes headlines with every record, but rarely with the context needed to understand it. Each article explains what a figure really means, what remains to be solved and what is still a promise, with verified sources and charts ready to cite. That makes it easier to bring this story to any audience accurately, without exaggerating or downplaying it."),
+            ("For business leaders", "Fusion is already an industry, with private investment, supply chains and power purchase agreements. Behind it come opportunities in advanced manufacturing, materials, superconducting magnets, software and engineering services. Understanding the technology and its real timelines helps spot early where a company or a country can take part."),
+            ("For policymakers", "The countries that define their regulatory frameworks, training programs and participation in international projects today will be the ones that benefit from fusion when it reaches the grid. These articles offer a clear foundation in history, geopolitics, economics and safety for making informed decisions about a technology that could transform energy sovereignty."),
+            ("For students", "The fusion industry already employs more than 16,000 people and will need many more: physicists, engineers, programmers, technicians and materials specialists. Many students in Peru and across the Spanish-speaking world could be part of it but don't know where to start in their own language. Each article is a gateway to discover the field and to imagine a career in it."),
         ],
         "analogy": "Analogy",
-        "about_analogy": "If the conversation about fusion were a big conference, today almost half the talks would be in English and only 6 in 100 in Spanish. I want to be the interpreter in the booth for more than 640 million people.",
+        "about_analogy": "If the conversation about fusion were a big conference, today almost half the talks would be in English and only 6 in 100 in Spanish. Fusión en 5 minutos wants to be the interpreter in the booth for more than 640 million people.",
         "about_h_author": "The author",
         "about_author": [
             "I was lucky to be the last PhD student of <strong>Francis F. Chen</strong>, author of <em>Introduction to Plasma Physics and Controlled Fusion</em>, the book from which generations of physicists learned about plasmas.",
@@ -281,6 +295,9 @@ def build_about(lang):
     out = head(lang, t["about_title"], t["about_desc"], root, "home", alt)
     out += nav(lang, root, "about", alt)
     p = lambda items: "\n".join(f"      <p>{x}</p>" for x in items)
+    cards = "\n".join(
+        f'      <div class="aud" style="--c:var(--{c})"><h3>{h}</h3><p>{x}</p></div>'
+        for (h, x), c in zip(t["why_cards"], ["violet", "magenta", "orange", "violet"]))
     out += f"""
 <header class="about-hero">
   <h1 class="sr-only">{t['about_h1']}</h1>
@@ -293,7 +310,12 @@ def build_about(lang):
 {p(t['about_init'])}
     <div class="analogia"><b>{t['analogy']}</b><p>{t['about_analogy']}</p></div>
 
-    <div class="sec-h" style="margin-top:40px"><span class="num" style="--c:var(--magenta)">2</span><h2>{t['about_h_author']}</h2></div>
+    <div class="sec-h" style="margin-top:40px"><span class="num" style="--c:var(--magenta)">2</span><h2>{t['why_h']}</h2></div>
+    <div class="audiencias">
+{cards}
+    </div>
+
+    <div class="sec-h" style="margin-top:48px"><span class="num" style="--c:var(--orange);color:#1C1917">3</span><h2>{t['about_h_author']}</h2></div>
     <div class="autor" style="border-left-color:var(--magenta);margin:0 0 16px"><b>Humberto Torreblanca, PhD</b><span>{t['role']}</span></div>
 {p(t['about_author'])}
 
